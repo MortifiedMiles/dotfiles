@@ -20,6 +20,7 @@ SECRET_PATTERNS = [
     "*credentials*.json",
     "service_account*.json", "service-account*.json",
     "token.json", "tokens.json", "*_token.json",
+    "token.pickle", "token.pkl", "*_token.pickle", "credentials.pickle",
     "*.pem", "*.p12", "*.pfx", "*.key", "*.keystore",
     "id_rsa*", "id_ed25519*",
     ".netrc", ".pypirc", ".npmrc",

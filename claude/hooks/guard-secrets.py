@@ -16,6 +16,7 @@ BLOCKED_NAMES = [
     "*credentials*.json",
     "service_account*.json", "service-account*.json",
     "token.json", "tokens.json", "*_token.json",
+    "token.pickle", "token.pkl", "*_token.pickle", "credentials.pickle",
     "*access_token*", "*refresh_token*",
     "*.pem", "*.p12", "*.pfx", "*.key", "*.keystore",
     "id_rsa*", "id_ed25519*", "id_ecdsa*", "id_dsa*",
